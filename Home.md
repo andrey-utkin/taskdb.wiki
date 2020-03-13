@@ -23,3 +23,9 @@ taskdb lets you get any insights you want from your data. The data is just one s
 taskdb lets you structure your plans as loosely or as thoroughly as you want. Overview what you are doing as narrowly or as broadly as you want, all at the same time.
 
 taskdb can help you to reflect on why you do things, not just what you do. And even to understand why you don't want to do something which you think you have to do.
+
+TODO quick demo
+=====
+
+TODO how to install
+=====
