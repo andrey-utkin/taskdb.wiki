@@ -20,7 +20,7 @@ Why use taskdb?
 
 **taskdb lets you get any insights you want from your data.** The data is just one simple table, `tasks`. It lends itself to powerful querying with SQL.
 
-**taskdb lets you structure your plans as loosely or as thoroughly as you want.** Overview what you are doing as narrowly or as broadly as you want, all at the same time.
+**taskdb lets you structure your plans as loosely or as thoroughly as you want.** taskdb can compete with both a pen and paper todo list, and with a project management tool.
 
 **taskdb can help you to reflect on WHY you do things, not just WHAT you do.** And even to understand why you don't want to do something which you think you have to do.
 
