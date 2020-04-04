@@ -24,8 +24,10 @@ Why use taskdb?
 
 **taskdb can help you to reflect on WHY you do things, not just WHAT you do.** And even to understand why you don't want to do something which you think you have to do.
 
-TODO quick demo
+Live demo
 =====
+
+https://github.com/andrey-utkin/taskdb/wiki/Live-demo
 
 TODO how to install
 =====
