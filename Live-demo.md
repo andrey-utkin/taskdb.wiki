@@ -123,3 +123,15 @@ taskdb has bidirectional synchronization with CalDAV.
 Current demo system doesn't have a setup of CalDAV server nor calendaring applications. This is considered not a fatal flaw. The great thing about electronic calendars is availability and often wide choice of applications and services. I personally use Fastmail CalDAV service, their great calendaring web app, and Google Calendar app on Android.
 
 Use vdirsyncer sample config and `taskdb_cal_sync_setup` from [doc/demo/configs](https://github.com/andrey-utkin/taskdb/tree/master/doc/demo/configs) to set it up, and `taskdb_cal_sync_loop` to run continuous sync.
+
+## Command line interface
+
+`ta <description> [project]` ("task add"):
+
+`ta "Consider migration to taskdb"`
+
+`tea [uuid]` ("task edit annotation"):
+
+When no uuid given, edits last edited or last added item.
+
+Annotation is a field different from the description, a free form text which is available in calendar events associated with the the items.
