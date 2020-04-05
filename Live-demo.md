@@ -18,6 +18,10 @@ Visit the dashboards.
 
 ### "Fictional SDLC task" dashboard
 
+"Fictional SDLC task" is an example of how all the concerns of software development life cycle for a single feature can be noted and organized in taskdb.
+
+There are many interesting things one can query and visualize about such structured projects. In this example dashboard, it is shown how to visualize amount of work being done in every single day, against every phase of the project.
+
 ### "Workout" dashboard
 
 ### "Sleep" dashboard
@@ -120,7 +124,7 @@ You should see a couple of tabs with various queries open. But the most useful t
 
 taskdb has bidirectional synchronization with CalDAV.
 
-Current demo system doesn't have a setup of CalDAV server nor calendaring applications. This is considered not a fatal flaw. The great thing about electronic calendars is availability and often wide choice of applications and services. I personally use Fastmail CalDAV service, their great calendaring web app, and Google Calendar app on Android.
+Current demo system doesn't have a setup of CalDAV server nor calendaring applications. This is considered not a fatal flaw. The great thing about electronic calendars is availability and often wide choice of mature applications and services. I personally use Fastmail.com CalDAV service, their great calendaring web app, and Google Calendar app on Android.
 
 Use vdirsyncer sample config and `taskdb_cal_sync_setup` from [doc/demo/configs](https://github.com/andrey-utkin/taskdb/tree/master/doc/demo/configs) to set it up, and `taskdb_cal_sync_loop` to run continuous sync.
 
@@ -135,3 +139,9 @@ Use vdirsyncer sample config and `taskdb_cal_sync_setup` from [doc/demo/configs]
 When no uuid given, edits last edited or last added item.
 
 Annotation is a field different from the description, a free form text which is available in calendar events associated with the the items.
+
+`tdone [uuid]` ("task done")
+
+`tlog <description> [project]` ("task log" - create task item in 'completed' state)
+
+`tdt` ("tasks due today")
