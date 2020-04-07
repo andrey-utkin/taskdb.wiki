@@ -18,23 +18,29 @@ Visit the dashboards.
 
 ### "Fictional SDLC task" dashboard
 
+[[/img/fictional-task_grafana.png]]
+
 "Fictional SDLC task" is an example of how all the concerns of software development life cycle for a single feature can be noted and organized in taskdb.
 
 There are many interesting things one can query and visualize about such structured projects. In this example dashboard, it is shown how to visualize amount of work being done in every single day, against every phase of the project.
 
-![](/img/fictional-task_grafana.png)
-
-[[/img/fictional-task_grafana.png]]
-
-![](/img/fictional-task_grafana.png)
-
 ### "Workout" dashboard
 
+[[/img/workout_grafana.png]]
+
 ### "Sleep" dashboard
+
+[[/img/sleep_hrwk_grafana.png]]
+
+[[/img/sleep_timeswk_grafana.png]]
+
+[[/img/sleep_delays_grafana.png]]
 
 ## Diagrams
 
 ### Task decomposition graph
+
+[[/img/fictional-task_all.png]]
 
 Open http://localhost in your browser to get into the directory of graph diagrams rendered by taskdb.
 
@@ -42,41 +48,13 @@ Let's look at the task decomposition diagram for the aforementioned "Fictional S
 
 ### Gantt chart
 
+[[/img/fictional-task_gantt.png]]
+
 Run in a container shell:
 
-`taskdb_tree_mermaid c76424ef-bf8f-495c-89f7-e75adb595a32`
-The output, which looks like the listing below, can be fed into MermaidJS, a diagram rendering engine.
+`taskdb_tree_mermaid c76424ef-bf8f-495c-89f7-e75adb595a32` (the argument is the ID of the topmost element).
+The output can be fed into MermaidJS, a diagram rendering engine.
 MermaidJS has a CLI tool, and also an online web editor and viewer.
-```
-gantt
-title Implement a certain feature [fictional-task]
-    Implement a certain feature [fictional-task] : 2020-05-04 09:00:00+00:00, 2020-05-08 18:00:00+00:00
-    fictional-task Requirement gathering and analysis [ft-analyze] : 2020-05-04 09:00:00+00:00, 2020-05-05 12:00:00+00:00
-    ft-analyze read feature request : 2020-05-04 09:00:00+00:00, 3600s
-    ft-analyze arrange a decision making meeting with stakeholders : 2020-05-04 10:00:00+00:00, 3600s
-    ft-analyze decision making meeting with stakeholders : 2020-05-05 11:00:00+00:00, 3600s
-    fictional-task Design [ft-design] : 2020-05-05 14:00:00+00:00, 2020-05-05 18:00:00+00:00
-    ft-design identify approaches : 2020-05-05 14:00:00+00:00, 3600s
-    ft-design evaluate approaches : 2020-05-05 15:00:00+00:00, 7200s
-    ft-design identify optimal approach : 2020-05-05 17:00:00+00:00, 3600s
-    fictional-task Implementation [ft-impl] : 2020-05-06 09:00:00+00:00, 2020-05-06 17:00:00+00:00
-    ft-impl Implement backend [ft-impl-backend] : 2020-05-06 09:00:00+00:00, 2020-05-06 13:00:00+00:00
-    ft-impl-backend add tests : 2020-05-06 09:00:00+00:00, 3600s
-    ft-impl-backend implement functionality to pass tests : 2020-05-06 10:00:00+00:00, 10800s
-    ft-impl Implement frontend [ft-impl-frontend] : 2020-05-06 14:00:00+00:00, 2020-05-06 17:00:00+00:00
-    ft-impl-frontend add tests : 2020-05-06 14:00:00+00:00, 3600s
-    ft-impl-frontend implement functionality to pass tests : 2020-05-06 15:00:00+00:00, 7200s
-    fictional-task Testing [ft-test] : 2020-05-06 17:00:00+00:00, 2020-05-07 13:00:00+00:00
-    ft-test push to branch and trigger CI job : 2020-05-06 17:00:00+00:00, 3600s
-    ft-test analyze test results from CI job : 2020-05-07 09:00:00+00:00, 3600s
-    ft-test fix test failures (placeholder) : 2020-05-07 10:00:00+00:00, 10800s
-    fictional-task Deployment [ft-deploy] : 2020-05-07 14:00:00+00:00, 2020-05-08 11:00:00+00:00
-    ft-deploy merge to master when CI clean : 2020-05-07 14:00:00+00:00, 3600s
-    ft-deploy analyze test results from CI job of master branch : 2020-05-08 09:00:00+00:00, 3600s
-    ft-deploy make release when CI clean : 2020-05-08 10:00:00+00:00, 3600s
-    fictional-task Maintenance [ft-maint] : 2020-05-08 14:00:00+00:00, 2020-05-08 16:00:00+00:00
-    ft-maint code cleanup : 2020-05-08 14:00:00+00:00, 7200s
-```
 
 ### Text-mode tree view
 
@@ -117,6 +95,8 @@ c76424ef-bf8f-495c-89f7-e75adb595a32 (Implement a certain feature [fictional-tas
 ```
 
 ## OmniDB
+
+[[/img/omnidb.png]]
 
 Besides the traditional PostgreSQL command line shell, there are very modern, powerful and easy to use visual table editors. I had best results with OmniDB.
 
