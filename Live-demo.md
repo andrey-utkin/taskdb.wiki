@@ -40,7 +40,7 @@ There are many interesting things one can query and visualize about such structu
 
 ### Task decomposition graph
 
-[[/img/fictional-task_all.png]]
+[[/img/fictional-task_depgraph.png]]
 
 Open http://localhost in your browser to get into the directory of graph diagrams rendered by taskdb.
 
