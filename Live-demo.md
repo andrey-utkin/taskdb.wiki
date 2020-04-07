@@ -24,6 +24,10 @@ There are many interesting things one can query and visualize about such structu
 
 ![](/img/fictional-task_grafana.png)
 
+[[/img/fictional-task_grafana.png]]
+
+![](/img/fictional-task_grafana.png)
+
 ### "Workout" dashboard
 
 ### "Sleep" dashboard
