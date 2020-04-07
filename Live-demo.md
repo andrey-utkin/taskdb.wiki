@@ -22,6 +22,8 @@ Visit the dashboards.
 
 There are many interesting things one can query and visualize about such structured projects. In this example dashboard, it is shown how to visualize amount of work being done in every single day, against every phase of the project.
 
+![](/img/fictional-task_grafana.png)
+
 ### "Workout" dashboard
 
 ### "Sleep" dashboard
