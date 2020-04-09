@@ -59,7 +59,7 @@ Visit the dashboards.
 
 [[/img/fictional-task_grafana.png]]
 
-"Fictional SDLC task" is an example of how all the concerns of software development life cycle for a single feature can be noted and organized in taskdb.
+"Fictional SDLC task" is an example of organizing entire software development life cycle for a single feature.
 
 There are many interesting things one can query and visualize about such structured projects. In this example dashboard, it is shown how to visualize amount of work being done in every single day, against every phase of the project.
 
