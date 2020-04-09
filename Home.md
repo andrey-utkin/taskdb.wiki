@@ -29,5 +29,7 @@ Live demo
 
 [Follow the link](Live-demo).
 
-TODO how to install
+How to install
 =====
+
+[Follow the link](Install).
