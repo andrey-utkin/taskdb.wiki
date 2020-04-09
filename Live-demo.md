@@ -4,7 +4,22 @@ There is a Docker container with taskdb, key FOSS usability components and a few
 
 ## Deploy
 
-Spawn the container as prescribed by `launch-container` script: https://github.com/andrey-utkin/taskdb/blob/master/doc/demo/docker/launch-container
+Spawn the container as prescribed by [`launch-container` script](https://github.com/andrey-utkin/taskdb/blob/master/doc/demo/docker/launch-container):
+
+```
+CONTAINER_ID=$(
+    docker run \
+	-d \
+	-p 3000:3000 \
+	-p 8000:8000 \
+	-p 25482:25482 \
+	-p 5432:5432 \
+	-p 80:80 \
+	andreyutkin/taskdb-provisioned:latest
+)
+docker exec -it $CONTAINER_ID /bin/bash -i
+docker kill $CONTAINER_ID
+```
 
 Warning: Nginx, Grafana and OmniDB services are listening to 0.0.0.0 and thus all host's networks, not just to localhost. This unresolved issue is related to this demo container and not a fundamental flaw of taskdb.
 
