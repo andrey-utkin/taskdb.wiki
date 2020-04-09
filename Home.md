@@ -1,7 +1,5 @@
 <img src="https://raw.githubusercontent.com/andrey-utkin/taskdb/master/doc/taskdb_logo.png" width=256 alt="taskdb logo">
 
-TODO collage of interfaces
-
 What is taskdb?
 =====
 
