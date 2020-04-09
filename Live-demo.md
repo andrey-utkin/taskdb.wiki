@@ -10,18 +10,16 @@ Spawn the container as prescribed by [`launch-container` script](https://github.
 CONTAINER_ID=$(
     docker run \
 	-d \
-	-p 3000:3000 \
-	-p 8000:8000 \
-	-p 25482:25482 \
-	-p 5432:5432 \
-	-p 80:80 \
+	-p 127.0.0.1:3000:3000 \
+	-p 127.0.0.1:8000:8000 \
+	-p 127.0.0.1:25482:25482 \
+	-p 127.0.0.1:5432:5432 \
+	-p 127.0.0.1:80:80 \
 	andreyutkin/taskdb-provisioned:latest
 )
 docker exec -it $CONTAINER_ID /bin/bash -i
 docker kill $CONTAINER_ID
 ```
-
-Warning: Nginx, Grafana and OmniDB services are listening to 0.0.0.0 and thus all host's networks, not just to localhost. This unresolved issue is related to this demo container and not a fundamental flaw of taskdb.
 
 ## Calendar
 
@@ -95,7 +93,7 @@ Run in a container shell:
 
 `taskdb_tree_mermaid c76424ef-bf8f-495c-89f7-e75adb595a32` (the argument is the ID of the topmost element).
 The output can be fed into MermaidJS, a diagram rendering engine.
-MermaidJS has a CLI tool, and also an online web editor and viewer.
+MermaidJS has a CLI tool, and also an [online web editor and viewer](https://mermaidjs.github.io/mermaid-live-editor/).
 
 ### Text-mode tree view
 
