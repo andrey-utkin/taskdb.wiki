@@ -27,7 +27,7 @@ Why use taskdb?
 Live demo
 =====
 
-https://github.com/andrey-utkin/taskdb/wiki/Live-demo
+[Follow the link](Live-demo.md).
 
 TODO how to install
 =====
