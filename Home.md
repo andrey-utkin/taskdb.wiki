@@ -5,7 +5,7 @@ TODO collage of interfaces
 What is taskdb?
 =====
 
-A free and open source software to manage a TODO list, and much more.
+A free and open source software to manage a TODO list, projects, or entire life.
 
 Why use taskdb?
 =====
