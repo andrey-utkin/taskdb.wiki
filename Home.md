@@ -8,7 +8,7 @@ A free and open source software to manage a TODO list, projects, or entire life.
 Why use taskdb?
 =====
 
-**taskdb is FOSS.** Free, open source, hackable and self-hostable.
+**taskdb is FOSS.** Free, open source, adaptable and self-hostable.
 
 **taskdb backs up your data.** On each transaction, it makes a backup of all data and saves the new revision in git repo, and pushes the updates to a remote destination.
 
