@@ -31,3 +31,8 @@ How to install
 =====
 
 [Follow the link](Install).
+
+See also
+=====
+
+You may also like my [wearable computer](https://github.com/andrey-utkin/wearable-computer/wiki) project. It enables me to use a Linux workstation literally as I'm walking. I use it to check or update my taskdb data on the go quite often!
