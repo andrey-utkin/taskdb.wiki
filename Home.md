@@ -35,4 +35,6 @@ How to install
 See also
 =====
 
-You may also like my [wearable computer](https://github.com/andrey-utkin/wearable-computer/wiki) project. It enables me to use a Linux workstation literally as I'm walking. I use it to check or update my taskdb data on the go quite often!
+You may also like my [wearable computer](https://github.com/andrey-utkin/wearable-computer/wiki) project. It enables me to use a Linux workstation literally as I'm walking. I use it to check or update my taskdb data on the go quite often! Also calendar notifications as text-to-speech, and onto a smartwatch is nice.
+
+[Gentoo Linux](http://gentoo.org/) is an unusual choice for containers, but was a great help in making this demo container to work. I couldn't get systemd to start all the services I needed, so thanks OpenRC. Alpine Linux has OpenRC, but actually starting the services was problematic for some reasons. Being Gentoo developer, I just picked it up and the journey was even easier than I expected!
