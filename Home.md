@@ -12,7 +12,7 @@ Why use taskdb?
 
 **taskdb backs up your data.** On each transaction, it makes a backup of all data and saves the new revision in git repo, and pushes the updates to a remote destination.
 
-**taskdb is reliable.** It humbly works together with great existing software via established formats and protocols. It is focused on to making exciting workflows possible, and doesn't implement a complete solution itself.
+**taskdb is reliable.** It humbly works together with great existing software via established formats and protocols. It is focused on making exciting workflows possible, and doesn't implement a complete solution itself.
 
 **taskdb lets you see and change your plans and activities in many ways.** In calendar apps, visual table editors, direct SQL queries, specialised CLI utilities, visual dashboards and diagrams. On any OS, and even on a smartphone.
 
