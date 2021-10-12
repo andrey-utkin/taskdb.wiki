@@ -5,6 +5,8 @@ What is taskdb?
 
 A free and open source software to manage a TODO list, projects, or entire life.
 
+taskdb's ancestor project, TaskWarrior, seeks funding - [consider donating](https://github.com/sponsors/GothenburgBitFactory)!
+
 Why use taskdb?
 =====
 
